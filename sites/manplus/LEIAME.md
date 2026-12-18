@@ -9,7 +9,7 @@ Nova versão do site **manplus.com.br**: uma página única com o mesmo conteúd
 3. **Em que podemos te ajudar?** Os 4 serviços com os ícones do site atual, que ficam vermelhos ao passar o mouse.
 4. **Controle de pragas:** desinsetização, desratização, descupinização e manejo de pombos e morcegos, com foto e a lei.
 5. **Limpeza de caixas d'água (ECOLIMPBOX):** texto, vídeo e o prazo de 180 dias.
-6. **Análise de água e efluentes:** análise de água, de efluentes e regularização de poços, com a lei.
+6. **Análise de água e efluentes:** as etapas (coleta no local, análise em laboratório, resultado digital) com uma foto em destaque, e os cartões de análise de água, de efluentes e regularização de poços, com a lei.
 7. **Sanitização:** texto e vídeo.
 8. **Quem somos:** texto, vídeo institucional e os compromissos da empresa.
 9. **Fale conosco:** WhatsApp, telefone, e-mail, endereço (abre o Google Maps) e formulário.
@@ -32,9 +32,13 @@ Nova versão do site **manplus.com.br**: uma página única com o mesmo conteúd
 | `favicon.ico`, `images/favicon-32x32.png` | os mesmos |
 
 Vídeos do YouTube: `U1qx56qhvrA` (institucional), `O_WTdvNdqM0` (caixa d'água) e `RV0iwpXCiX0` (sanitização).
-Eles mostram só a capa e carregam o YouTube quando a pessoa clica, o que deixa a página bem mais rápida.
+Eles **tocam dentro do próprio site**, no quadro do vídeo: o visitante não é levado para o YouTube. Até o clique, o quadro mostra só a capa, o que deixa a página bem mais rápida (e funciona mesmo sem JavaScript).
 
-`images/og-manplus.jpg` é nova: é a imagem que aparece quando alguém compartilha o link no WhatsApp ou nas redes. Ela foi montada com as fotos e a logo do site.
+Dentro do player continuam o logotipo do YouTube e as sugestões de vídeos do mesmo canal no fim, porque o player é do YouTube. Para tirar isso de vez, basta ter os arquivos MP4 dos 3 vídeos (o dono do canal baixa no YouTube Studio, em Conteúdo › ⋮ › Baixar): com eles, o quadro pode passar a usar o player do próprio navegador, sem nada do YouTube.
+
+`images/servicos/laboratorio-analise-agua.jpg` é nova: foto ilustrativa **criada por inteligência artificial** (Morphix) para a seção de análise de água, porque o site atual só tinha fotos pequenas para ela.
+
+`images/og-manplus.jpg` também é nova: é a imagem que aparece quando alguém compartilha o link no WhatsApp ou nas redes. Ela foi montada com as fotos e a logo do site.
 
 ## Diferenças em relação ao site atual
 

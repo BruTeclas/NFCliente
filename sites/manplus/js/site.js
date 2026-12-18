@@ -59,26 +59,18 @@
     for (const s of secoes) observadorSecoes.observe(s);
   }
 
-  // Vídeos: capa leve, o YouTube só carrega ao clicar
-  for (const v of document.querySelectorAll('.video[data-id]')) {
-    const id = v.dataset.id;
-    const capa = v.querySelector('img');
-    // Tenta a capa em alta resolução; se não existir, fica a padrão.
-    const hd = new Image();
-    hd.onload = () => { if (hd.naturalWidth >= 640) capa.src = hd.src; };
-    hd.src = 'https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg';
-    capa.addEventListener('error', () => { capa.style.display = 'none'; });
-
-    v.querySelector('.video-capa').addEventListener('click', (e) => {
-      e.preventDefault();
-      const f = document.createElement('iframe');
-      f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1';
-      f.title = v.dataset.titulo || 'Vídeo';
-      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-      f.allowFullscreen = true;
-      v.replaceChildren(f);
-      evento('video_play', { video_id: id });
-    });
+  // Vídeos: tocam dentro do próprio quadro (a capa é um srcdoc, não sai do site).
+  // Ao clicar no play, avisa o Google Tag Manager.
+  for (const f of document.querySelectorAll('.video iframe')) {
+    const ligar = () => {
+      try {
+        const doc = f.contentDocument;
+        if (!doc || doc.URL !== 'about:srcdoc') return;
+        doc.addEventListener('click', () => evento('video_play', { video_id: f.closest('.video').dataset.id }), { once: true });
+      } catch (e) { /* já é o player do YouTube */ }
+    };
+    f.addEventListener('load', ligar);
+    ligar();
   }
 
   // Botões "Solicitar orçamento" de cada serviço já escolhem o serviço no formulário
