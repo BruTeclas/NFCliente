@@ -75,3 +75,25 @@ A aba "Gestor" começou na v1.7.0 com segmentos e avisos. Ideias para as próxim
 - **Modelos de página por segmento** (ideia 6).
 - **Administradores:** ver quem tem acesso ao painel.
 - **Links nas páginas públicas:** mostrar links do administrador também para os visitantes (hoje os avisos só aparecem no painel do cliente).
+
+## 8. Página de Momentos (chaveiro de presente)
+
+**A ideia:** além do cartão de visita, um segundo tipo de página para **eternizar momentos**. Exemplo: a pessoa ganha um chaveiro de aniversário e os amigos enviam fotos e vídeos, que ficam guardados na página dela.
+
+**Como funciona:**
+- **Dono (quem ganhou o chaveiro):** a página mostra título, foto de capa e um carrossel com fotos e vídeos, vistos um por um em tela cheia, com "Enviado por Fulano" e o recado. **Não consegue apagar nada.**
+- **Amigos:** recebem um **link de envio** (diferente do link da página), colocam o nome, um recado opcional e enviam fotos e vídeos, sem cadastro.
+- **Administrador:** cria a página, define os limites e é o **único que apaga**.
+
+**Por que parou (dezembro de 2026):** os vídeos não cabem no plano grátis do Supabase (1 GB de espaço e 5 GB de tráfego por mês, o que dá cerca de 30 vídeos no sistema inteiro). Um vídeo de 30 segundos do celular tem de 20 a 60 MB.
+
+**Caminhos para retomar:**
+- **Só fotos:** cabe no plano grátis e aproveita a galeria de produtos (v1.7.6).
+- **Com vídeos:** plano Pro do Supabase (100 GB de espaço e 250 GB de tráfego) ou um armazenamento de vídeo à parte. Vender o Momentos mais caro que o cartão para cobrir o custo.
+
+**A decidir:**
+- Se o dono pode ocultar um item impróprio e avisar o administrador (sem apagar).
+- Página pública ou com PIN para ver.
+- Prazo para os amigos enviarem (por data ou abrir e fechar no painel).
+- Limites por página: quantidade de itens, duração e tamanho dos vídeos.
+- Quanto tempo o conteúdo fica guardado ("eternizado" enquanto o plano estiver ativo, anual ou vitalício) e um botão "Baixar tudo" para o dono.
