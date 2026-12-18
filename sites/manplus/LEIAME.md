@@ -15,28 +15,30 @@ Nova versão do site **manplus.com.br**: uma página única com o mesmo conteúd
 9. **Fale conosco:** WhatsApp, telefone, e-mail, endereço (abre o Google Maps) e formulário.
 10. **Rodapé** com os serviços e os contatos, e no celular uma barra fixa com **WhatsApp · Ligar · Orçamento**.
 
-## Fotos e vídeos usados (todos do site atual)
+## Fotos e vídeos usados
 
-| Arquivo novo | Arquivo no site atual |
+Do site atual: a logo (`images/logo-manplus.png`), os 8 ícones de serviço (`images/icones/`), os desenhos de cidade (`images/skyline.png` e `images/skyline-claro.png`, antes `bg2.png` e `bg.png`) e o ícone do site (`favicon.ico`, `images/favicon-32x32.png`).
+
+As fotos dos serviços são **novas, criadas por inteligência artificial** em alta resolução (1200 px), no lugar das fotos de 500×280 px do site atual:
+
+| Foto | Onde aparece |
 |---|---|
-| `images/logo-manplus.png` | `images/logo.png` |
-| `images/servicos/desinsetizacao.jpg` | `images/01.jpg` |
-| `images/servicos/desratizacao.jpg` | `images/02.jpg` |
-| `images/servicos/descupinizacao.jpg` | `images/03.jpg` |
-| `images/servicos/manejo-pombos-morcegos.jpg` | `images/04.jpg` |
-| `images/servicos/analise-agua.jpg` | `images/analiseagua.jpg` |
-| `images/servicos/analise-efluentes.jpg` | `images/analiseefluentes.jpg` |
-| `images/servicos/regularizacao-pocos.jpg` | `images/regularizacaopocos.jpg` |
-| `images/icones/*.png` (8 ícones) | `images/icones/*.png` |
-| `images/skyline.png`, `images/skyline-claro.png` | `images/bg2.png`, `images/bg.png` |
-| `favicon.ico`, `images/favicon-32x32.png` | os mesmos |
+| `images/servicos/desinsetizacao.jpg` | Abertura e Controle de pragas |
+| `images/servicos/desratizacao.jpg` | Abertura e Controle de pragas |
+| `images/servicos/descupinizacao.jpg` | Controle de pragas |
+| `images/servicos/manejo-pombos-morcegos.jpg` | Controle de pragas |
+| `images/servicos/analise-agua.jpg` | Abertura e Análise de água |
+| `images/servicos/analise-efluentes.jpg` | Análise de água |
+| `images/servicos/regularizacao-pocos.jpg` | Análise de água |
+| `images/servicos/laboratorio-analise-agua.jpg` | Análise de água (foto em destaque) |
+| `images/servicos/sanitizacao.jpg` | Sanitização (foto em destaque) |
+
+Para trocar uma foto, basta substituir o arquivo mantendo o mesmo nome (JPG, cerca de 1200 px de largura, formato 16:9; as duas em destaque são 3:2).
 
 Vídeos do YouTube: `U1qx56qhvrA` (institucional), `O_WTdvNdqM0` (caixa d'água) e `RV0iwpXCiX0` (sanitização).
 Eles **tocam dentro do próprio site**, no quadro do vídeo: o visitante não é levado para o YouTube. Até o clique, o quadro mostra só a capa, o que deixa a página bem mais rápida (e funciona mesmo sem JavaScript).
 
 Dentro do player continuam o logotipo do YouTube e as sugestões de vídeos do mesmo canal no fim, porque o player é do YouTube. Para tirar isso de vez, basta ter os arquivos MP4 dos 3 vídeos (o dono do canal baixa no YouTube Studio, em Conteúdo › ⋮ › Baixar): com eles, o quadro pode passar a usar o player do próprio navegador, sem nada do YouTube.
-
-`images/servicos/laboratorio-analise-agua.jpg` é nova: foto ilustrativa **criada por inteligência artificial** (Morphix) para a seção de análise de água, porque o site atual só tinha fotos pequenas para ela.
 
 As ilustrações de bactérias, vírus, ácaros e fungos da seção de sanitização foram desenhadas para o site (vetoriais, ficam dentro do `index.html`).
 
