@@ -10,7 +10,7 @@ Nova versão do site **manplus.com.br**: uma página única com o mesmo conteúd
 4. **Controle de pragas:** desinsetização, desratização, descupinização e manejo de pombos e morcegos, com foto e a lei.
 5. **Limpeza de caixas d'água (ECOLIMPBOX):** texto, vídeo e o prazo de 180 dias.
 6. **Análise de água e efluentes:** as etapas (coleta no local, análise em laboratório, resultado digital) com uma foto em destaque, e os cartões de análise de água, de efluentes e regularização de poços, com a lei.
-7. **Sanitização:** texto e vídeo.
+7. **Sanitização:** texto e vídeo; "O que a sanitização combate" (bactérias, vírus, ácaros e fungos, com ilustrações); "Por que sanitizar" (benefícios) e "Onde aplicamos" (residências, condomínios, comércios e escritórios, indústrias).
 8. **Quem somos:** texto, vídeo institucional e os compromissos da empresa.
 9. **Fale conosco:** WhatsApp, telefone, e-mail, endereço (abre o Google Maps) e formulário.
 10. **Rodapé** com os serviços e os contatos, e no celular uma barra fixa com **WhatsApp · Ligar · Orçamento**.
@@ -37,6 +37,8 @@ Eles **tocam dentro do próprio site**, no quadro do vídeo: o visitante não é
 Dentro do player continuam o logotipo do YouTube e as sugestões de vídeos do mesmo canal no fim, porque o player é do YouTube. Para tirar isso de vez, basta ter os arquivos MP4 dos 3 vídeos (o dono do canal baixa no YouTube Studio, em Conteúdo › ⋮ › Baixar): com eles, o quadro pode passar a usar o player do próprio navegador, sem nada do YouTube.
 
 `images/servicos/laboratorio-analise-agua.jpg` é nova: foto ilustrativa **criada por inteligência artificial** (Morphix) para a seção de análise de água, porque o site atual só tinha fotos pequenas para ela.
+
+As ilustrações de bactérias, vírus, ácaros e fungos da seção de sanitização foram desenhadas para o site (vetoriais, ficam dentro do `index.html`).
 
 `images/og-manplus.jpg` também é nova: é a imagem que aparece quando alguém compartilha o link no WhatsApp ou nas redes. Ela foi montada com as fotos e a logo do site.
 
